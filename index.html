@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords"
+        content="transporte sostenible, autos eléctricos, bicicletas, movilidad urbana, transporte ecológico">
+    <meta name="author" content="Joseph Carrera">
+    <title>Transporte sostenible</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="shortcut icon" href="./img/icons/auto.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="./img/logo-jecs.png" alt="logo del sitio" width="60">
+        <h1>Transporte sostenible</h1>
+        <button>☰</button>
+        <nav id="menu">
+            <a href="#introduccion">Inicio</a>
+            <a href="#autos">Autos Eléctricos</a>
+            <a href="#bicicletas">Bicicletas</a>
+            <a href="#movilidad">Movilidad Urbana</a>
+        </nav>
+    </header>
+    <main>
+        <section id="introduccion">
+            <h2>Introducción al transporte sostenible</h2>
+            <figure>
+                <img src="./img/auto_audi.jpg" alt="Auto Audi">
+                <figcaption>Imagen de un auto</figcaption>
+            </figure>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vel augue a nisi placerat facilisis. Integer
+                feugiat, enim a viverra tincidunt, ipsum nunc finibus lorem, sed pharetra orci magna a ex. Donec
+                malesuada mi id augue cursus, non volutpat justo porta.</p>
+        </section>
+        <section id="autos">
+            <h2>Autos eléctricos: innovación y eficiencia</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum malesuada lacus vel risus suscipit,
+                nec interdum metus congue. Aenean non dignissim justo. Donec ut felis eu urna volutpat porttitor.
+                Suspendisse potenti.</p>
+            <p>Morbi imperdiet, nibh in aliquam pharetra, risus justo feugiat libero, non efficitur tortor urna non
+                turpis. Fusce convallis metus at orci tincidunt ultricies.</p>
+            <ul>
+                <li>Lorem ipsum dolor sit amet.</li>
+                <li>Eaque et enim aspernatur unde.</li>
+                <li>Quidem consequuntur nam suscipit temporibus!</li>
+                <li>Sed modi nulla in facere.</li>
+                <li>Aperiam eius assumenda ex atque.</li>
+            </ul>
+        </section>
+        <section id="bicicletas">
+            <h2>Bicicletas y movilidad personal</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut gravida mauris vel purus vulputate, nec
+                varius neque tempus. Curabitur at justo id mi mattis pharetra. Pellentesque interdum blandit magna, ac
+                lacinia felis malesuada id.</p>
+            <figure>
+                <img src="./img/bicileta.jpg" alt="Bicicleta">
+                <figcaption>Imagen de una bicleta</figcaption>
+            </figure>
+            <p>Vivamus condimentum, tortor et porttitor tristique, lectus leo vulputate ex, at viverra turpis nisl nec
+                magna.</p>
+        </section>
+        <section id="movilidad">
+            <h2>Movilidad urbana inteligente</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vitae purus eget nisl posuere maximus. Sed
+                aliquet, nunc id porta dapibus, neque urna fringilla felis, et tincidunt nisl justo ac nisi. Integer
+                euismod erat ac purus cursus finibus.</p>
+            <p>Aliquam erat volutpat. Mauris interdum nisi in lorem luctus porttitor. Suspendisse nec elementum enim,
+                sit amet efficitur augue.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; Joseph Carrera 2025. Todos los derechos reservados.</p>
+        <p>
+            <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                    alt="¡CSS Válido!" />
+            </a>
+        </p>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const botonMenu = document.querySelector("header button");
+            const menu = document.getElementById("menu");
+
+            botonMenu.addEventListener("click", () => {
+                // Alterna la visibilidad del menú
+                menu.classList.toggle("activo");
+            });
+
+            // Cierra el menú al hacer clic en un enlace
+            menu.querySelectorAll("a").forEach(enlace => {
+                enlace.addEventListener("click", () => {
+                    menu.classList.remove("activo");
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
